@@ -1,0 +1,229 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#F6F0E4">
+<title>منيو هيل ودار</title>
+<meta name="claude:search" content="منيو إلكتروني للعرض فقط لمنشأة عراقية اسمها هيل ودار (HAIL W DAR) تقدم أكلات بيتية ومعجنات وحلويات. يتصفح الزائر الأقسام (دولمة، لحم بعجين، كبة، بورك، كليجة، كيك، مقلوبة) ويرى الأصناف وأسعارها بالدينار العراقي. تصميم هادئ بألوان كريمية وبنية وذهبية. قائمة طعام، منيو مطعم.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@500;600&family=Tajawal:wght@400;500;700&display=swap">
+<style>
+/* التصميم: منيو للعرض فقط، عمود واحد مريح على الهاتف، كريمي وبني وذهبي مطفي */
+:root{
+  --bg:#F6F0E4; --card:#FFFBF4; --fg:#3B2A20; --muted:#6B5546;
+  --gold:#A98A4F; --gold-deep:#7C6232; --olive:#7A7F54; --line:rgba(59,42,32,.14);
+  --btn-bg:#3B2A20; --btn-fg:#F6F0E4;
+  --display:"Amiri","Tajawal",serif; --body:"Tajawal",system-ui,-apple-system,"Segoe UI",sans-serif; --latin:"Cormorant Garamond","Times New Roman",serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#1F1712; --card:#2A2019; --fg:#F1E8D8; --muted:#BFAE98;
+  --gold:#C9A867; --gold-deep:#D8BC82; --olive:#A4AA7C; --line:rgba(241,232,216,.15);
+  --btn-bg:#F1E8D8; --btn-fg:#1F1712; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#1F1712; --card:#2A2019; --fg:#F1E8D8; --muted:#BFAE98;
+  --gold:#C9A867; --gold-deep:#D8BC82; --olive:#A4AA7C; --line:rgba(241,232,216,.15);
+  --btn-bg:#F1E8D8; --btn-fg:#1F1712; color-scheme:dark}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--fg);font-family:var(--body);font-size:16px;line-height:1.7;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));
+  -webkit-tap-highlight-color:transparent;
+}
+a{color:inherit;text-decoration:none}
+:focus-visible{outline:2px solid var(--gold);outline-offset:3px;border-radius:6px}
+.wrap{max-width:860px;margin-inline:auto}
+svg.i{width:1em;height:1em}
+
+header.top{display:flex;align-items:center;gap:10px;padding-block:14px;border-bottom:1px solid var(--line)}
+.brand{display:flex;align-items:center;gap:10px}
+.brand svg{width:38px;height:38px;flex:none}
+.brand b{font-family:var(--display);font-size:22px;line-height:1;display:block}
+.brand small{font-family:var(--latin);font-weight:600;letter-spacing:.28em;font-size:11px;color:var(--gold-deep);direction:ltr;display:block;margin-top:3px}
+
+main{min-height:60vh}
+.hero{display:flex;flex-direction:column;align-items:center;text-align:center;padding-block:48px 56px}
+.hero svg{width:88px;height:88px;margin-bottom:18px}
+.hero h1{font-family:var(--display);font-size:clamp(54px,15vw,84px);line-height:1.05;margin:0;font-weight:700}
+.hero .en{font-family:var(--latin);font-weight:600;letter-spacing:.42em;text-indent:.42em;font-size:clamp(15px,4vw,20px);color:var(--gold-deep);margin-top:10px;direction:ltr}
+.rule{display:flex;align-items:center;gap:14px;margin:26px 0 22px;width:min(260px,70%)}
+.rule::before,.rule::after{content:"";flex:1;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.rule i{width:7px;height:7px;background:var(--gold);transform:rotate(45deg)}
+.tagline{font-family:var(--display);font-size:clamp(21px,5.4vw,27px);line-height:1.6;color:var(--muted);margin:0;text-wrap:balance}
+.btn{display:inline-flex;align-items:center;gap:10px;margin-top:30px;min-height:52px;padding:0 34px;border-radius:999px;background:var(--btn-bg);color:var(--btn-fg);font-weight:500;font-size:17px;border:1px solid var(--btn-bg);transition:opacity .2s,transform .15s}
+.btn:active{transform:scale(.97)}
+.btn:hover{opacity:.88}
+
+.head{padding-block:32px 16px}
+.eyebrow{font-family:var(--latin);font-weight:600;letter-spacing:.34em;font-size:12px;color:var(--gold-deep);direction:ltr;text-align:right}
+.head h2{font-family:var(--display);font-size:clamp(34px,9vw,48px);line-height:1.2;margin:4px 0 0}
+.head p{margin:4px 0 0;color:var(--muted)}
+.crumbs{font-size:14px;color:var(--muted);display:flex;gap:8px;flex-wrap:wrap;margin-bottom:14px}
+.crumbs a:hover{color:var(--fg)}
+
+.cats{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding-bottom:48px}
+@media(min-width:720px){.cats{grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}}
+.cat{display:flex;flex-direction:column;justify-content:space-between;gap:22px;min-height:136px;padding:18px;border-radius:18px;background:var(--card);border:1px solid var(--line);transition:border-color .25s,transform .25s}
+.cat:hover{border-color:var(--gold);transform:translateY(-2px)}
+.cat h3{font-family:var(--display);font-size:23px;line-height:1.25;margin:0}
+.cat .sub{font-family:var(--latin);font-weight:600;font-size:15px;letter-spacing:.05em;color:var(--gold-deep);direction:ltr;text-align:right}
+.cat .n{font-size:13px;color:var(--muted)}
+.cat.soon{background:transparent;border-style:dashed}
+
+.chips{display:flex;gap:8px;overflow-x:auto;padding-block:12px;scrollbar-width:none;border-bottom:1px solid var(--line)}
+.chips::-webkit-scrollbar{display:none}
+.chip{flex:none;height:38px;display:inline-flex;align-items:center;padding:0 16px;border-radius:999px;border:1px solid var(--line);font-size:14.5px;font-weight:500;white-space:nowrap}
+.chip[aria-current="true"]{background:var(--btn-bg);border-color:var(--btn-bg);color:var(--btn-fg)}
+
+.list{display:grid;gap:12px;padding-block:8px 56px}
+.item{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;align-items:end;padding:16px 18px;border-radius:16px;background:var(--card);border:1px solid var(--line)}
+.item h3{font-family:var(--display);font-size:22px;line-height:1.3;margin:0}
+.item p{margin:2px 0 0;font-size:14px;line-height:1.6;color:var(--muted)}
+.item .meta{grid-column:1;display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:6px}
+.portion{font-size:12.5px;font-weight:500;color:var(--olive);border:1px solid var(--olive);border-radius:999px;padding:0 11px}
+.price{grid-row:1 / span 2;grid-column:2;align-self:center;text-align:left;direction:ltr;font-weight:700;font-size:21px;line-height:1.1;font-variant-numeric:tabular-nums;white-space:nowrap}
+.price small{display:block;font-size:11.5px;font-weight:500;letter-spacing:.14em;color:var(--gold-deep);margin-top:3px}
+.soon-box{text-align:center;padding:72px 12px 96px;color:var(--muted)}
+.soon-box b{display:block;font-family:var(--display);font-size:26px;color:var(--fg)}
+
+footer{border-top:1px solid var(--line);padding-block:26px 34px;text-align:center;color:var(--muted);font-size:13px}
+footer b{display:block;font-family:var(--display);font-size:18px;color:var(--fg)}
+footer span{font-family:var(--latin);letter-spacing:.3em;color:var(--gold-deep);font-weight:600;font-size:12px}
+
+#top{position:fixed;left:calc(16px + env(safe-area-inset-left,0px));bottom:calc(16px + env(safe-area-inset-bottom,0px));width:46px;height:46px;border-radius:50%;background:var(--btn-bg);color:var(--btn-fg);border:0;display:flex;align-items:center;justify-content:center;opacity:0;pointer-events:none;transform:translateY(10px);transition:opacity .25s,transform .25s;cursor:pointer}
+#top.show{opacity:1;pointer-events:auto;transform:none}
+#top svg{width:20px;height:20px;stroke:currentColor;fill:none;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body style="margin:0">
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="logo" viewBox="0 0 120 120" fill="none">
+    <circle cx="60" cy="60" r="56" stroke="#A98A4F" stroke-width="1.6"/>
+    <circle cx="60" cy="60" r="50" stroke="#A98A4F" stroke-width=".6" opacity=".55"/>
+    <path d="M36 88V58a24 24 0 0 1 48 0v30" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M44 88c3-11 9-16 16-16s13 5 16 16" stroke="#A98A4F" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M30 88h60" stroke="currentColor" stroke-width="3" stroke-linecap="round"/>
+    <path d="M54 62c-3-4 3-6 0-10M66 62c-3-4 3-6 0-10" stroke="#7A7F54" stroke-width="2" stroke-linecap="round"/>
+  </symbol>
+</svg>
+
+<div dir="rtl" lang="ar" class="wrap">
+  <header class="top">
+    <a class="brand" href="#home" aria-label="الصفحة الرئيسية">
+      <svg><use href="#logo"/></svg>
+      <span><b>هيل ودار</b><small>HAIL W DAR</small></span>
+    </a>
+  </header>
+  <main id="app"></main>
+  <footer><b>هيل ودار</b><span>HAIL W DAR</span></footer>
+</div>
+<button id="top" type="button" aria-label="العودة إلى أعلى الصفحة"><svg viewBox="0 0 24 24"><path d="M6 15l6-6 6 6"/></svg></button>
+
+<script>
+/* الأسعار بالدينار العراقي (IQD) منقولة حرفياً من قائمة المنشأة. الأصناف قيد الاعتماد غير معروضة. */
+const CATS = [
+ {id:'dolma', ar:'الدولمة', en:'Dolma', items:[
+  ['دولمة وسط','','دولمة عراقية بيتية بحجم وسط.',10000],
+  ['دولمة كبير','','دولمة عراقية بيتية بحجم كبير.',15000]]},
+ {id:'lahm', ar:'اللحم بعجين', en:'Lahm Bi Ajeen', items:[
+  ['لحم بعجين دجاج','40 قطعة','لحم بعجين بالدجاج، صنع بيتي.',16000],
+  ['لحم بعجين لحم عراقي','40 قطعة','لحم بعجين باللحم العراقي، صنع بيتي.',25000]]},
+ {id:'pastries', ar:'الفطائر والمعجنات', en:'Pastries & Bakery', items:[
+  ['كباب عروك','نصف كيلو','كباب عروك بيتي.',8000],
+  ['فطائر جبن','15 قطعة','فطائر محشوة بالجبن.',10000],
+  ['فطائر دجاج','15 قطعة','فطائر محشوة بالدجاج.',12000],
+  ['ميني بيتزا','30 قطعة','ميني بيتزا بحجم صغير.',10000]]},
+ {id:'kibbeh', ar:'الكبة', en:'Kibbeh', items:[
+  ['كبة حلب لحم عراقي','50 قطعة','كبة حلب باللحم العراقي.',30000],
+  ['كبة حلب دجاج','100 قطعة','كبة حلب بالدجاج.',30000],
+  ['كبة بيتية جاب لحم عراقي','50 قطعة','كبة بيتية (جاب) باللحم العراقي.',22000],
+  ['كبة بيتية جاب دجاج','100 قطعة','كبة بيتية (جاب) بالدجاج.',35000]]},
+ {id:'borek', ar:'البورك', en:'Borek', items:[
+  ['بورك لحم عراقي','50 قطعة','بورك محشو باللحم العراقي.',20000],
+  ['بورك دجاج','100 قطعة','بورك محشو بالدجاج.',25000],
+  ['بورك جبن','30 قطعة','بورك محشو بالجبن.',10000]]},
+ {id:'kleicha', ar:'الكليجة والحلويات', en:'Kleicha & Sweets', items:[
+  ['كليجة مشكل','كيلو','تشكيلة من أنواع الكليجة العراقية.',8000],
+  ['كليجة تمر','كيلو','كليجة عراقية بالتمر.',8000],
+  ['كليجة حلقوم','كيلو','كليجة عراقية بالحلقوم.',8000],
+  ['كليجة سمسم','كيلو','كليجة عراقية بالسمسم.',8000],
+  ['كليجة مبروشة','كيلو','كليجة مبروشة عراقية.',8000],
+  ['كليجة خفيفي','كيلو','كليجة خفيفي عراقية.',8000],
+  ['كليجة خفيفي تمر بالجوز','كيلو','كليجة خفيفي بالتمر والجوز.',10000],
+  ['كليجة جوز','كيلو','كليجة عراقية بالجوز.',12000]]},
+ {id:'cakes', ar:'الكيك', en:'Cakes', items:[
+  ['كيك شاي بقشور البرتقال','','كيك شاي بقشور البرتقال.',10000],
+  ['كيك بيتي بالشوكولاتة البلجيكية','','كيك بيتي بالشوكولاتة البلجيكية.',10000]]},
+ {id:'maqluba', ar:'المقلوبة', en:'Maqluba', items:[
+  ['مقلوبة دجاجة كاملة','دجاجة كاملة','مقلوبة بالدجاج، دجاجة كاملة.',15000],
+  ['مقلوبة نصف دجاجة','نصف دجاجة','مقلوبة بالدجاج، نصف دجاجة.',10000]]}
+];
+const TAGLINE = 'من نكهة الدار، لكل سفرة حكاية.';
+const fmt = new Intl.NumberFormat('en-US');
+const app = document.getElementById('app');
+
+function h(tag, attrs, ...kids){
+  const el = document.createElement(tag);
+  for (const [k,v] of Object.entries(attrs||{})){
+    if (v==null||v===false) continue;
+    if (k==='class') el.className=v; else if (k==='text') el.textContent=v; else el.setAttribute(k,v);
+  }
+  kids.flat().forEach(c => c!=null && el.append(c.nodeType ? c : document.createTextNode(c)));
+  return el;
+}
+function logo(){ const s=document.createElementNS('http://www.w3.org/2000/svg','svg'); const u=document.createElementNS('http://www.w3.org/2000/svg','use'); u.setAttribute('href','#logo'); s.append(u); return s; }
+const countText = n => n===0?'قريباً':n===1?'صنف واحد':n===2?'صنفان':n<=10?n+' أصناف':n+' صنفاً';
+
+function home(){
+  return [h('section',{class:'hero'},
+    logo(), h('h1',{text:'هيل ودار'}), h('div',{class:'en',text:'HAIL W DAR'}),
+    h('div',{class:'rule','aria-hidden':'true'},h('i')),
+    h('p',{class:'tagline',text:TAGLINE}),
+    h('a',{class:'btn',href:'#menu'},'تصفح المنيو'))];
+}
+function menu(){
+  return [h('div',{class:'head'},h('div',{class:'eyebrow',text:'MENU'}),h('h2',{text:'المنيو'}),h('p',{text:'اختر القسم لتصفح أصنافه وأسعاره.'})),
+    h('div',{class:'cats'},CATS.map(c=>h('a',{class:'cat'+(c.items.length?'':' soon'),href:'#'+c.id},
+      h('div',null,h('h3',{text:c.ar}),h('div',{class:'sub',text:c.en})),
+      h('div',{class:'n',text:countText(c.items.length)}))))];
+}
+function category(c){
+  const list = c.items.length
+    ? h('div',{class:'list'},c.items.map(([name,portion,desc,price])=>
+        h('article',{class:'item'},
+          h('div',null,h('h3',{text:name}),desc?h('p',{text:desc}):null),
+          h('div',{class:'price'},fmt.format(price),h('small',{text:'IQD'})),
+          portion?h('div',{class:'meta'},h('span',{class:'portion',text:portion})):null)))
+    : h('div',{class:'soon-box'},h('b',{text:'قريباً'}),h('span',{text:'نعمل على إضافة أصناف هذا القسم.'}));
+  return [
+    h('nav',{class:'chips','aria-label':'الأقسام'},CATS.map(x=>h('a',{class:'chip',href:'#'+x.id,'aria-current':x.id===c.id?'true':null,text:x.ar}))),
+    h('div',{class:'head'},
+      h('div',{class:'crumbs'},h('a',{href:'#home',text:'الرئيسية'}),h('span',{text:'/'}),h('a',{href:'#menu',text:'الأقسام'})),
+      h('div',{class:'eyebrow',text:c.en.toUpperCase()}),h('h2',{text:c.ar})),
+    list];
+}
+function render(){
+  const key = location.hash.slice(1) || 'home';
+  const c = CATS.find(x=>x.id===key);
+  document.title = 'منيو هيل ودار';
+  app.replaceChildren(...(key==='menu'?menu():c?category(c):home()));
+  window.scrollTo(0,0);
+  const cur = app.querySelector('.chip[aria-current="true"]'); if (cur) cur.scrollIntoView({inline:'center',block:'nearest'});
+}
+window.addEventListener('hashchange',render);
+render();
+
+const topBtn = document.getElementById('top');
+addEventListener('scroll',()=>topBtn.classList.toggle('show',scrollY>420),{passive:true});
+topBtn.addEventListener('click',()=>scrollTo({top:0,behavior:'smooth'}));
+</script>
+
+</body>
+</html>
